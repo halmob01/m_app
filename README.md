@@ -91,3 +91,8 @@ Ogni unità U01–U60 contiene **un'attività visuale** graduata, realizzata con
 Le prove di lettura e le attività sul quaderno continuano a essere proposte anche senza indizi illustrati. L'interfaccia dello studente mostra soprattutto il livello, il pulsante di ascolto e le risposte grandi; i dettagli restano nell'area docente.
 
 Il redesign utilizza **Anton** e **Manrope**, superfici calde, navy e verde tenue, ispirandosi alla gerarchia visiva di design esaminati su [getdesign.md](https://getdesign.md/). Tutte le scelte e gli anti-pattern sono documentati in [DESIGN.md](DESIGN.md). Catalogo e linee guida di attribuzione in [docs/PICTOGRAMS.md](docs/PICTOGRAMS.md), testo MIT in [assets/pictograms/LICENSE](assets/pictograms/LICENSE). Gli asset usati dall'app sono inclusi nella cache della PWA **v6**.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): funzioni, applicazioni, dipendenze e limiti.
